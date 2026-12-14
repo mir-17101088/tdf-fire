@@ -1,0 +1,586 @@
+{
+ "about": "The Daily Star Centre, night of 18-19 Dec 2025, level by level. t = minutes after midnight (22 = 12:22 am, 209 = 3:29 am). Every interval traces to source/timeline.md (T#), source/story.md (P#) or Mir's answers of 12 Dec 2026 (CLAUDE.md > Decisions). to:null = the source gives no end. Never show these numbers as readouts on the page (Mir, 12 Dec).",
+ "levels": [
+  "G",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "R"
+ ],
+ "levels_src": "Mir 12 Dec: ground + 1st-8th floors + rooftop",
+ "names": {
+  "G": "Ground",
+  "1": "1st",
+  "2": "2nd",
+  "3": "3rd",
+  "4": "4th",
+  "5": "5th",
+  "6": "6th",
+  "7": "7th",
+  "8": "8th",
+  "R": "Roof"
+ },
+ "cctv": {
+  "G": [
+   "gate-1",
+   "gate-2",
+   "gate-3",
+   "gate-4",
+   "gate-5"
+  ],
+  "1": [
+   "1st-floor"
+  ],
+  "2": [
+   "store"
+  ],
+  "3": [
+   "library-3f"
+  ],
+  "4": [
+   "kitchen-4f",
+   "masked-4f"
+  ],
+  "5": [
+   "masked-5f",
+   "smoke-5f"
+  ],
+  "8": [],
+  "8_src": "Mir 12 Dec: there was no CCTV on the 8th floor"
+ },
+ "people": {
+  "count": 28,
+  "count_src": "P38",
+  "roof_from": 25,
+  "roof_from_src": "T3 (reached the rooftop, locked the gate)",
+  "down_at": 209,
+  "down_src": "T25 + Mir: brought down by the army and gathered at the back of the building at 3:29",
+  "away_after": 240,
+  "away_src": "P77 (until after 4am) + F23 (by 4:20 am all brought out of the compound): the 28 leave from 4 am",
+  "away_by": 260,
+  "away_by_src": "F23 (by 4:20 am all the staff had been brought out of the compound)"
+ },
+ "lights_out": {
+  "at": 32,
+  "src": "T14",
+  "scope": "entire building"
+ },
+ "mob": [
+  {
+   "level": "G",
+   "at": 23,
+   "src": "T2",
+   "note": "gate breached, ground floor wrecked"
+  },
+  {
+   "level": "1",
+   "at": 24,
+   "src": "T12"
+  },
+  {
+   "level": "3",
+   "at": 31,
+   "until": 42,
+   "src": "T10",
+   "note": "library torn apart ~12:32 (P31)"
+  },
+  {
+   "level": "4",
+   "at": 32,
+   "src": "T17",
+   "note": "kitchen looted 12:34 (T9)"
+  },
+  {
+   "level": "5",
+   "at": 38,
+   "src": "T13"
+  },
+  {
+   "level": "2",
+   "at": 40,
+   "src": "T16, P31-P32",
+   "note": "tried to force the storeroom; burning paper pushed through the door"
+  },
+  {
+   "level": "outside",
+   "at": 50,
+   "src": "T21",
+   "note": "the blaze drove the mob outside"
+  }
+ ],
+ "fire": [
+  {
+   "level": "G",
+   "from": 28,
+   "to": 65,
+   "src": "T15 (set inside the main gate premises), T18 (out 1:05)"
+  },
+  {
+   "level": "1",
+   "from": 46,
+   "to": 65,
+   "src": "T4 (raging on G and 1st by 12:46), T18"
+  },
+  {
+   "level": "2",
+   "from": 40,
+   "to": 150,
+   "src": "T16 (12:40), T24 (still raging 1:47), P32 (until at least 2:30am)",
+   "note": "storeroom; the end is 'at least'"
+  },
+  {
+   "level": "3",
+   "from": 46,
+   "to": 65,
+   "src": "Mir 12 Dec: the fire spread from the ground floor to the 3rd",
+   "note": "times not given: drawn with the main blaze (T4) and out with it (T18, P33). Never state these minutes in copy."
+  }
+ ],
+ "smoke": [
+  {
+   "level": "G",
+   "from": 28.3,
+   "to": null,
+   "level_of": "light",
+   "src": "CCTV still, ground floor wash room area, 12:28:20: thick white smoke (research/footage.md B #15); supports T15"
+  },
+  {
+   "level": "3",
+   "from": 42,
+   "to": null,
+   "level_of": "filled",
+   "src": "T10"
+  },
+  {
+   "level": "4",
+   "from": 45,
+   "to": null,
+   "level_of": "filled",
+   "src": "T7 (cafe filled at 12:45; until at least 03:00, so no end is drawn)"
+  },
+  {
+   "level": "6",
+   "from": 45,
+   "to": null,
+   "level_of": "filling",
+   "src": "T11 (newsroom)"
+  },
+  {
+   "level": "7",
+   "from": 45,
+   "to": null,
+   "level_of": "filled",
+   "src": "T8"
+  },
+  {
+   "level": "R",
+   "from": 46,
+   "to": 73,
+   "level_of": "filled",
+   "src": "T4, T5 (clearing 1:13)"
+  },
+  {
+   "level": "R",
+   "from": 94,
+   "to": 107,
+   "level_of": "light",
+   "src": "T6"
+  }
+ ],
+ "help": [
+  {
+   "at": 32,
+   "what": "army near the premises, not stopping the crowd",
+   "src": "P36, P37, Mir 12 Dec"
+  },
+  {
+   "at": 50,
+   "what": "army (~20/25 soldiers) comes to the front of the burning building",
+   "src": "T21, Mir 12 Dec"
+  },
+  {
+   "at": 61,
+   "what": "fire service arrives from the Farmgate side; stopped by the mob on its way (photo)",
+   "src": "T22, P33, Mir 12 Dec"
+  },
+  {
+   "at": 65,
+   "what": "main fire on G and 1st out",
+   "src": "T18, P33"
+  },
+  {
+   "at": 120,
+   "what": "additional deployment arrives",
+   "src": "P85 (old P49): \"Additional deployment arrived at 2am\""
+  },
+  {
+   "at": 110,
+   "what": "two or three firefighters reach the roof through thick smoke and try to evacuate the staff with a crane",
+   "src": "F17 (1:45-1:50 am)"
+  },
+  {
+   "at": 120,
+   "what": "crane rescue of the cafeteria manager Mamun; members of the mob try to pull him away",
+   "src": "P78 (2 am; old P41)"
+  },
+  {
+   "at": 140,
+   "what": "Mamun assaulted during the evacuation; officials abandon the crane plan",
+   "src": "F19 (around 2:20 am)"
+  },
+  {
+   "at": 160,
+   "what": "three or four soldiers reach the roof",
+   "src": "F20 (around 2:40 am)"
+  },
+  {
+   "at": 209,
+   "what": "the army brings the trapped staff down and gathers them at the back of the building",
+   "src": "T25, F22 (3:29 am)"
+  },
+  {
+   "at": 260,
+   "what": "all the staff brought out of the compound with the army and the fire service",
+   "src": "F23 (by 4:20 am)"
+  },
+  {
+   "at": 280,
+   "what": "evacuation complete; the staff taken to an army camp",
+   "src": "F24 (4:40 am)"
+  },
+  {
+   "at": 390,
+   "what": "the staff leave the army camp",
+   "src": "F25 (6:30 am)"
+  }
+ ],
+ "posts": [
+  {
+   "at": 20,
+   "who": "Ilias Hossain",
+   "text": "Prothom Alo done, now come to Daily Star everyone.",
+   "src": "P26-P27"
+  },
+  {
+   "at": 50,
+   "who": "Zyma Islam",
+   "text": "I can't breathe anymore. There’s too much smoke. I’m inside. You are killing me.",
+   "src": "P34, T23"
+  }
+ ],
+ "road_fire": {
+  "from": 32,
+  "src": "P37 (small crowd setting fire to objects on the road, ~12:32)",
+  "to": 65,
+  "to_src": "not given: drawn out with the main fire (T18). The Jamuna video shows road fires still smouldering at about 1:01-1:02 (research/footage.md A)"
+ },
+ "scenes": {
+  "about": "Scroll keyframes for site/js/building.js. One entry per step card, in page order; 'beats' are reached as the card arrives (first) and while it is read (the rest). t = minutes after midnight, chosen inside the minute the card's source gives; level = the floor that lifts out; still = the CCTV card (ids in site/parts/building.html); cam = framing. Never shown as numbers.",
+  "building": {
+   "start": {
+    "t": 22.4,
+    "cam": "whole",
+    "src": "T1 (mob at the gate 12:22; Map II ends here)"
+   },
+   "cards": [
+    {
+     "src": "F3 (around midnight; background line, read with the clock at 12:22)",
+     "beats": [
+      {
+       "t": 22.45,
+       "cam": "whole"
+      }
+     ]
+    },
+    {
+     "src": "P31 s1 (12:23), T2; still gate-2 12:23:12",
+     "beats": [
+      {
+       "t": 23.2,
+       "level": "G",
+       "still": "gate-2",
+       "cam": "still"
+      }
+     ]
+    },
+    {
+     "src": "T12 (12:24); still 1st-floor 12:24:50",
+     "beats": [
+      {
+       "t": 24.85,
+       "level": "1",
+       "still": "1st-floor",
+       "cam": "still"
+      }
+     ]
+    },
+    {
+     "src": "T3 (12:25), P38",
+     "beats": [
+      {
+       "t": 25.5,
+       "level": "R",
+       "cam": "roof"
+      }
+     ]
+    },
+    {
+     "src": "T15 (12:28); still smoke-g 12:28:20",
+     "beats": [
+      {
+       "t": 28.45,
+       "level": "G",
+       "still": "smoke-g",
+       "cam": "still"
+      }
+     ]
+    },
+    {
+     "src": "T10 (12:31), P31 s2 (about 12:32), T14 (12:32); still library-3f 12:33:10",
+     "beats": [
+      {
+       "t": 31.75,
+       "level": "3",
+       "still": "library-3f",
+       "cam": "still"
+      },
+      {
+       "t": 32.25,
+       "level": "3",
+       "still": "library-3f",
+       "cam": "still"
+      }
+     ]
+    },
+    {
+     "src": "P37 (around 12:32)",
+     "beats": [
+      {
+       "t": 32.45,
+       "cam": "street"
+      }
+     ]
+    },
+    {
+     "src": "T17 (12:32), T9 (12:34), T13 (12:38); stills 12:33:19, 00:36:42, 00:40:47",
+     "beats": [
+      {
+       "t": 32.55,
+       "level": "4",
+       "still": "masked-4f",
+       "cam": "still"
+      },
+      {
+       "t": 34.3,
+       "level": "4",
+       "still": "kitchen-4f",
+       "cam": "still"
+      },
+      {
+       "t": 38.3,
+       "level": "5",
+       "still": "masked-5f",
+       "cam": "still"
+      }
+     ]
+    },
+    {
+     "src": "T16 (12:40), P31 s3, P32 s1; still store 12:40:48",
+     "beats": [
+      {
+       "t": 40.85,
+       "level": "2",
+       "still": "store",
+       "cam": "still"
+      },
+      {
+       "t": 41.5,
+       "level": "2",
+       "still": "store",
+       "cam": "still"
+      }
+     ]
+    },
+    {
+     "src": "P32 s2, Mir 12 Dec, T4 (12:46); still smoke-5f 00:46:19",
+     "beats": [
+      {
+       "t": 46.35,
+       "level": "5",
+       "still": "smoke-5f",
+       "cam": "whole"
+      }
+     ]
+    },
+    {
+     "src": "P34 (12:50)",
+     "beats": [
+      {
+       "t": 50.2,
+       "level": "R",
+       "cam": "roof"
+      }
+     ]
+    },
+    {
+     "src": "T21 (12:50-12:53), Mir 12 Dec",
+     "beats": [
+      {
+       "t": 50.45,
+       "cam": "street"
+      },
+      {
+       "t": 53.3,
+       "cam": "street"
+      }
+     ]
+    },
+    {
+     "src": "P33 s1 (1:01); fire-truck photo (Mir 12 Dec)",
+     "beats": [
+      {
+       "t": 61.2,
+       "cam": "street",
+       "still": "firetruck"
+      }
+     ]
+    },
+    {
+     "src": "P33 s2-s3 (1:05; the storeroom fire burns on)",
+     "beats": [
+      {
+       "t": 65.4,
+       "level": "2",
+       "cam": "whole"
+      }
+     ]
+    },
+    {
+     "src": "T5 (1:13), T6 (1:34-1:47, light smoke again), T24 (1:47 storeroom still raging): the 2nd floor lifts out",
+     "beats": [
+      {
+       "t": 73.3,
+       "level": "R",
+       "cam": "roof"
+      },
+      {
+       "t": 94.3,
+       "level": "2",
+       "cam": "whole"
+      },
+      {
+       "t": 107.3,
+       "level": "2",
+       "cam": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  "building-coda": {
+   "start": {
+    "t": 107.4,
+    "cam": "whole",
+    "src": "T24 (1:47), end of the first scene"
+   },
+   "cards": [
+    {
+     "src": "F17 (1:45-1:50 am)",
+     "beats": [
+      {
+       "t": 110.2,
+       "cam": "roof"
+      }
+     ]
+    },
+    {
+     "src": "P78 (2 am)",
+     "beats": [
+      {
+       "t": 120.2,
+       "cam": "whole"
+      }
+     ]
+    },
+    {
+     "src": "F19 (around 2:20 am)",
+     "beats": [
+      {
+       "t": 140.2,
+       "cam": "whole"
+      }
+     ]
+    },
+    {
+     "src": "F20 (around 2:40 am), F21 (4th-floor cafe smoke until at least 3 am)",
+     "beats": [
+      {
+       "t": 160.2,
+       "cam": "roof"
+      },
+      {
+       "t": 180.2,
+       "level": "4",
+       "cam": "whole"
+      }
+     ]
+    },
+    {
+     "src": "T25 (3:29), Mir 12 Dec",
+     "beats": [
+      {
+       "t": 209.1,
+       "cam": "whole"
+      },
+      {
+       "t": 211.9,
+       "cam": "whole"
+      }
+     ]
+    },
+    {
+     "src": "P77 (until after 4am), F23 (by 4:20 am)",
+     "beats": [
+      {
+       "t": 240.3,
+       "cam": "whole"
+      },
+      {
+       "t": 260.3,
+       "cam": "whole"
+      }
+     ]
+    },
+    {
+     "src": "F24 (4:40 am), F25 (6:30 am)",
+     "beats": [
+      {
+       "t": 280.2,
+       "cam": "whole"
+      },
+      {
+       "t": 390.2,
+       "cam": "whole"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "smoke_rise": {
+  "levels": "G 1 2 4 5 6 7 8",
+  "from": 44.5,
+  "step": 0.17,
+  "level_of": "filled",
+  "src": "Mir 12 Dec (smoke filled every floor; times not given), T7/T8/T11 (4th, 7th and 6th filled at 12:45), T4 (roof at 12:46): drawn as one rise from the ground up between 12:44 and 12:46. Never stated in copy."
+ },
+ "fire_service_travel": {
+  "from": 59.8,
+  "src": "T22/P33 (around 1:01): the ghost mark enters at the Farmgate end of the drawn avenue and reaches the front at 1:01"
+ }
+}

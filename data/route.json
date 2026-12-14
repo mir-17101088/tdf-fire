@@ -1,0 +1,110 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "daily-star",
+   "properties": {
+    "id": "daily-star",
+    "name_kml": "The Daily Star"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.390633,
+     23.755873
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "route-fire-service",
+   "properties": {
+    "id": "route-fire-service",
+    "name_kml": "First Fire Service vehicle arrived from farmgate as the karwan bazar road was blocked)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      90.390408,
+      23.756991
+     ],
+     [
+      90.390824,
+      23.755932
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "route-army",
+   "properties": {
+    "id": "route-army",
+    "name_kml": "Army arrived from Karwan Bazar(Daily star building already on fire when they arrived - and the mob was standing outside the daily star office)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      90.391289,
+      23.755064
+     ],
+     [
+      90.390972,
+      23.755888
+     ],
+     [
+      90.390834,
+      23.755914
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "prothom-alo",
+   "properties": {
+    "id": "prothom-alo",
+    "name_kml": "Prothom Alo Office"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.392748,
+     23.752413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "route-mob-pa-to-ds",
+   "properties": {
+    "id": "route-mob-pa-to-ds",
+    "name_kml": "After buring prothom alo mob took this path to the daily star"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      90.392764,
+      23.752333
+     ],
+     [
+      90.392363,
+      23.752252
+     ],
+     [
+      90.391373,
+      23.754754
+     ],
+     [
+      90.390917,
+      23.755851
+     ]
+    ]
+   }
+  }
+ ]
+}
