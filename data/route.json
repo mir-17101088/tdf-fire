@@ -1,5 +1,6 @@
 {
  "type": "FeatureCollection",
+ "source": "source/docs/Daily Star - Prothom Alo route - updated.kml (Mir, 14 Dec 2026); lengths along each line, haversine",
  "features": [
   {
    "type": "Feature",
@@ -18,10 +19,11 @@
   },
   {
    "type": "Feature",
-   "id": "route-fire-service",
+   "id": "route-fire-service-farmgate",
    "properties": {
-    "id": "route-fire-service",
-    "name_kml": "First Fire Service vehicle arrived from farmgate as the karwan bazar road was blocked)"
+    "id": "route-fire-service-farmgate",
+    "name_kml": "First Fire Service vehicle arrived from farmgate as the karwan bazar road was blocked)",
+    "length_m": 125
    },
    "geometry": {
     "type": "LineString",
@@ -39,10 +41,11 @@
   },
   {
    "type": "Feature",
-   "id": "route-army",
+   "id": "route-army-karwan-bazar",
    "properties": {
-    "id": "route-army",
-    "name_kml": "Army arrived from Karwan Bazar(Daily star building already on fire when they arrived - and the mob was standing outside the daily star office)"
+    "id": "route-army-karwan-bazar",
+    "name_kml": "Army arrived from Karwan Bazar(Daily star building already on fire when they arrived - and the mob was standing outside the daily star office)",
+    "length_m": 111
    },
    "geometry": {
     "type": "LineString",
@@ -82,7 +85,8 @@
    "id": "route-mob-pa-to-ds",
    "properties": {
     "id": "route-mob-pa-to-ds",
-    "name_kml": "After buring prothom alo mob took this path to the daily star"
+    "name_kml": "After buring prothom alo mob took this path to the daily star",
+    "length_m": 468
    },
    "geometry": {
     "type": "LineString",
@@ -103,6 +107,77 @@
       90.390917,
       23.755851
      ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "route-fire-service-stopped",
+   "properties": {
+    "id": "route-fire-service-stopped",
+    "name_kml": "fire services first vehicle stopped somewhere around here by the mob when they were coming from karwan bazar",
+    "length_m": 164
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      90.392083,
+      23.75301
+     ],
+     [
+      90.391523,
+      23.75439
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "line-shahbagh-ps-to-ds",
+   "properties": {
+    "id": "line-shahbagh-ps-to-ds",
+    "name_kml": "Shahbagh Police Station distance from the daily star",
+    "length_m": 2124
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      90.395857,
+      23.737568
+     ],
+     [
+      90.396067,
+      23.740824
+     ],
+     [
+      90.395701,
+      23.742716
+     ],
+     [
+      90.393817,
+      23.748561
+     ],
+     [
+      90.390965,
+      23.755938
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "shahbagh-ps",
+   "properties": {
+    "id": "shahbagh-ps",
+    "name_kml": "(start of) Shahbagh Police Station distance from the daily star"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.395857,
+     23.737568
     ]
    }
   }

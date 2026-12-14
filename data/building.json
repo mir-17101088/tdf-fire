@@ -1,5 +1,5 @@
 {
- "about": "The Daily Star Centre, night of 18-19 Dec 2025, level by level. t = minutes after midnight (22 = 12:22 am, 209 = 3:29 am). Every interval traces to source/timeline.md (T#), source/story.md (P#) or Mir's answers of 12 Dec 2026 (CLAUDE.md > Decisions). to:null = the source gives no end. Never show these numbers as readouts on the page (Mir, 12 Dec).",
+ "about": "The Daily Star Centre, night of 18-19 Dec 2025, level by level. t = minutes after midnight (22 = 12:22 am, 209 = 3:29 am). Every interval traces to source/timeline.md (T#, F#), source/story.md (P#, the editor's report-final of 15 Dec) or Mir's answers (CLAUDE.md > Decisions). to:null = the source gives no end. Never show these numbers as readouts on the page (Mir, 12 Dec).",
  "levels": [
   "G",
   "1",
@@ -51,23 +51,32 @@
    "smoke-5f"
   ],
   "8": [],
-  "8_src": "Mir 12 Dec: there was no CCTV on the 8th floor"
+  "8_src": "Mir 12 Dec: there was no CCTV on the 8th floor",
+  "R": [
+   "roof-1243",
+   "roof-1250"
+  ],
+  "R_src": "Mir 15 Dec: the roof camera (TOP FLOOR) at 12:43:22 and 12:50:37",
+  "back": [
+   "west-0330"
+  ],
+  "back_src": "Mir 15 Dec: WEST SIDE camera, 03:30:30, the staff taken to the back of the building"
  },
  "people": {
   "count": 28,
-  "count_src": "P38",
+  "count_src": "P70 (28 journalists and employees trapped inside), P4 (on the roof and elsewhere in the building)",
   "roof_from": 25,
-  "roof_from_src": "T3 (reached the rooftop, locked the gate)",
+  "roof_from_src": "T3, F6 (reached the rooftop, took shelter and locked the door)",
   "down_at": 209,
-  "down_src": "T25 + Mir: brought down by the army and gathered at the back of the building at 3:29",
+  "down_src": "T25, F22 (3:29: brought down by the army and gathered at the back of the building)",
   "away_after": 240,
-  "away_src": "P77 (until after 4am) + F23 (by 4:20 am all brought out of the compound): the 28 leave from 4 am",
+  "away_src": "P5 (evacuated after around 4:00am) + F23 (by 4:20 am all brought out of the compound): the 28 leave from 4 am",
   "away_by": 260,
   "away_by_src": "F23 (by 4:20 am all the staff had been brought out of the compound)"
  },
  "lights_out": {
   "at": 32,
-  "src": "T14",
+  "src": "T14, F8",
   "scope": "entire building"
  },
  "mob": [
@@ -87,7 +96,7 @@
    "at": 31,
    "until": 42,
    "src": "T10",
-   "note": "library torn apart ~12:32 (P31)"
+   "note": "library torn apart, 12:32 (P61)"
   },
   {
    "level": "4",
@@ -103,13 +112,13 @@
   {
    "level": "2",
    "at": 40,
-   "src": "T16, P31-P32",
+   "src": "T16, P61",
    "note": "tried to force the storeroom; burning paper pushed through the door"
   },
   {
    "level": "outside",
    "at": 50,
-   "src": "T21",
+   "src": "T21, F11",
    "note": "the blaze drove the mob outside"
   }
  ],
@@ -118,19 +127,19 @@
    "level": "G",
    "from": 28,
    "to": 65,
-   "src": "T15 (set inside the main gate premises), T18 (out 1:05)"
+   "src": "T15 (set inside the main gate premises), T18, F13 (out 1:05)"
   },
   {
    "level": "1",
    "from": 46,
    "to": 65,
-   "src": "T4 (raging on G and 1st by 12:46), T18"
+   "src": "T4 (raging on G and 1st by 12:46), T18, F13"
   },
   {
    "level": "2",
    "from": 40,
    "to": 150,
-   "src": "T16 (12:40), T24 (still raging 1:47), P32 (until at least 2:30am)",
+   "src": "T16 (12:40), T24 and F18 (still raging 1:47), P62 (until at least 2:30am)",
    "note": "storeroom; the end is 'at least'"
   },
   {
@@ -138,7 +147,7 @@
    "from": 46,
    "to": 65,
    "src": "Mir 12 Dec: the fire spread from the ground floor to the 3rd",
-   "note": "times not given: drawn with the main blaze (T4) and out with it (T18, P33). Never state these minutes in copy."
+   "note": "times not given: drawn with the main blaze (T4) and out with it (T18, P51). Never state these minutes in copy."
   }
  ],
  "smoke": [
@@ -182,41 +191,41 @@
    "from": 46,
    "to": 73,
    "level_of": "filled",
-   "src": "T4, T5 (clearing 1:13)"
+   "src": "T4, F10 (12:46), T5, F14 (clearing 1:13)"
   },
   {
    "level": "R",
    "from": 94,
    "to": 107,
    "level_of": "light",
-   "src": "T6"
+   "src": "T6, F16 (1:34-1:47)"
   }
  ],
  "help": [
   {
    "at": 32,
    "what": "army near the premises, not stopping the crowd",
-   "src": "P36, P37, Mir 12 Dec"
+   "src": "P68, F7, Mir 12 Dec"
   },
   {
    "at": 50,
    "what": "army (~20/25 soldiers) comes to the front of the burning building",
-   "src": "T21, Mir 12 Dec"
+   "src": "T21, F11, Mir 12 Dec"
   },
   {
    "at": 61,
    "what": "fire service arrives from the Farmgate side; stopped by the mob on its way (photo)",
-   "src": "T22, P33, Mir 12 Dec"
+   "src": "T22, F12, P50, Mir 12 Dec"
   },
   {
    "at": 65,
    "what": "main fire on G and 1st out",
-   "src": "T18, P33"
+   "src": "T18, F13, P51"
   },
   {
    "at": 120,
-   "what": "additional deployment arrives",
-   "src": "P85 (old P49): \"Additional deployment arrived at 2am\""
+   "what": "additional police arrive",
+   "src": "P5 (\"Additional police did not arrive until around 2:00am\")"
   },
   {
    "at": 110,
@@ -226,7 +235,7 @@
   {
    "at": 120,
    "what": "crane rescue of the cafeteria manager Mamun; members of the mob try to pull him away",
-   "src": "P78 (2 am; old P41)"
+   "src": "P74 (around 2:00am)"
   },
   {
    "at": 140,
@@ -264,18 +273,18 @@
    "at": 20,
    "who": "Ilias Hossain",
    "text": "Prothom Alo done, now come to Daily Star everyone.",
-   "src": "P26-P27"
+   "src": "P54"
   },
   {
    "at": 50,
    "who": "Zyma Islam",
-   "text": "I can't breathe anymore. There’s too much smoke. I’m inside. You are killing me.",
-   "src": "P34, T23"
+   "text": "I can’t breathe anymore. There’s too much smoke. I’m inside. You are killing me.",
+   "src": "P63, T23"
   }
  ],
  "road_fire": {
   "from": 32,
-  "src": "P37 (small crowd setting fire to objects on the road, ~12:32)",
+  "src": "P68, F7 (a small crowd setting fire to objects on the road, ~12:32)",
   "to": 65,
   "to_src": "not given: drawn out with the main fire (T18). The Jamuna video shows road fires still smouldering at about 1:01-1:02 (research/footage.md A)"
  },
@@ -285,11 +294,11 @@
    "start": {
     "t": 22.4,
     "cam": "whole",
-    "src": "T1 (mob at the gate 12:22; Map II ends here)"
+    "src": "T1, F4 (12:22: the mob at the gate; the rewind ends at 12:20)"
    },
    "cards": [
     {
-     "src": "F3 (around midnight; background line, read with the clock at 12:22)",
+     "src": "T1, F4 (12:22)",
      "beats": [
       {
        "t": 22.45,
@@ -298,7 +307,7 @@
      ]
     },
     {
-     "src": "P31 s1 (12:23), T2; still gate-2 12:23:12",
+     "src": "T2, F5 (12:23); still gate-2 12:23:12",
      "beats": [
       {
        "t": 23.2,
@@ -320,7 +329,7 @@
      ]
     },
     {
-     "src": "T3 (12:25), P38",
+     "src": "T3, F6 (12:25)",
      "beats": [
       {
        "t": 25.5,
@@ -341,7 +350,7 @@
      ]
     },
     {
-     "src": "T10 (12:31), P31 s2 (about 12:32), T14 (12:32); still library-3f 12:33:10",
+     "src": "T10 (12:31), P61 (12:32am), T14, F8 (12:32); still library-3f 12:33:10",
      "beats": [
       {
        "t": 31.75,
@@ -358,7 +367,7 @@
      ]
     },
     {
-     "src": "P37 (around 12:32)",
+     "src": "P68, F7 (around 12:32)",
      "beats": [
       {
        "t": 32.45,
@@ -390,7 +399,7 @@
      ]
     },
     {
-     "src": "T16 (12:40), P31 s3, P32 s1; still store 12:40:48",
+     "src": "T16 (12:40), P61; still store 12:40:48",
      "beats": [
       {
        "t": 40.85,
@@ -407,7 +416,18 @@
      ]
     },
     {
-     "src": "P32 s2, Mir 12 Dec, T4 (12:46); still smoke-5f 00:46:19",
+     "src": "P4; still roof-1243 12:43:22",
+     "beats": [
+      {
+       "t": 43.4,
+       "level": "R",
+       "still": "roof-1243",
+       "cam": "roof"
+      }
+     ]
+    },
+    {
+     "src": "Mir 12 Dec, T4, F9, F10 (12:45-12:46); still smoke-5f 00:46:19",
      "beats": [
       {
        "t": 46.35,
@@ -418,17 +438,18 @@
      ]
     },
     {
-     "src": "P34 (12:50)",
+     "src": "T23, F10, P63 (12:50); still roof-1250 12:50:37",
      "beats": [
       {
        "t": 50.2,
        "level": "R",
+       "still": "roof-1250",
        "cam": "roof"
       }
      ]
     },
     {
-     "src": "T21 (12:50-12:53), Mir 12 Dec",
+     "src": "T21, F11 (12:50-12:53), Mir 12 Dec",
      "beats": [
       {
        "t": 50.45,
@@ -441,17 +462,17 @@
      ]
     },
     {
-     "src": "P33 s1 (1:01); fire-truck photo (Mir 12 Dec)",
+     "src": "T22, F12, P50 (around 1:00-1:02), KML; fire-truck photo (Mir 12 Dec)",
      "beats": [
       {
        "t": 61.2,
-       "cam": "street",
-       "still": "firetruck"
+       "still": "firetruck",
+       "cam": "street"
       }
      ]
     },
     {
-     "src": "P33 s2-s3 (1:05; the storeroom fire burns on)",
+     "src": "T18, F13 (1:05), F15, P51 (the storeroom fire burns on)",
      "beats": [
       {
        "t": 65.4,
@@ -461,7 +482,7 @@
      ]
     },
     {
-     "src": "T5 (1:13), T6 (1:34-1:47, light smoke again), T24 (1:47 storeroom still raging): the 2nd floor lifts out",
+     "src": "T5, F14 (1:13), T6, F16 (1:34-1:47), T24, F18 (1:47 storeroom still raging): the 2nd floor lifts out",
      "beats": [
       {
        "t": 73.3,
@@ -479,16 +500,7 @@
        "cam": "whole"
       }
      ]
-    }
-   ]
-  },
-  "building-coda": {
-   "start": {
-    "t": 107.4,
-    "cam": "whole",
-    "src": "T24 (1:47), end of the first scene"
-   },
-   "cards": [
+    },
     {
      "src": "F17 (1:45-1:50 am)",
      "beats": [
@@ -499,7 +511,7 @@
      ]
     },
     {
-     "src": "P78 (2 am)",
+     "src": "P74 (around 2:00am), P5 (additional police around 2:00am)",
      "beats": [
       {
        "t": 120.2,
@@ -517,7 +529,7 @@
      ]
     },
     {
-     "src": "F20 (around 2:40 am), F21 (4th-floor cafe smoke until at least 3 am)",
+     "src": "F20 (around 2:40 am), P59 (2:41am), F21 (4th-floor cafe smoke until at least 3 am)",
      "beats": [
       {
        "t": 160.2,
@@ -531,20 +543,22 @@
      ]
     },
     {
-     "src": "T25 (3:29), Mir 12 Dec",
+     "src": "T25, F22 (3:29); still west-0330 03:30:30",
      "beats": [
       {
        "t": 209.1,
+       "still": "west-0330",
        "cam": "whole"
       },
       {
        "t": 211.9,
+       "still": "west-0330",
        "cam": "whole"
       }
      ]
     },
     {
-     "src": "P77 (until after 4am), F23 (by 4:20 am)",
+     "src": "F23 (by 4:20 am), P5 (after around 4:00am)",
      "beats": [
       {
        "t": 240.3,
@@ -577,10 +591,13 @@
   "from": 44.5,
   "step": 0.17,
   "level_of": "filled",
-  "src": "Mir 12 Dec (smoke filled every floor; times not given), T7/T8/T11 (4th, 7th and 6th filled at 12:45), T4 (roof at 12:46): drawn as one rise from the ground up between 12:44 and 12:46. Never stated in copy."
+  "src": "Mir 12 Dec (smoke filled every floor; times not given), F9 (12:45 smoke fills every floor), T7/T8/T11 (4th, 7th and 6th filled at 12:45), T4, F10 (roof at 12:46): drawn as one rise from the ground up between 12:44 and 12:46. Never stated in copy."
  },
  "fire_service_travel": {
   "from": 59.8,
-  "src": "T22/P33 (around 1:01): the ghost mark enters at the Farmgate end of the drawn avenue and reaches the front at 1:01"
+  "src": "T22, F12, P50 (around 1:00-1:02): the ghost mark enters at the Farmgate end of the drawn avenue and reaches the front at 1:01"
+ },
+ "density": {
+  "src": "plan/storyboard.md v3 > 2 > I.3: 0.5 inside, 1.0 at 12:46-1:13, 0.6 at 1:34-1:47, 0.4 from 2 am, 0.3 by 4:20 (js/building.js > density)"
  }
 }
