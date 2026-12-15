@@ -31,17 +31,28 @@
    "gate-2",
    "gate-3",
    "gate-4",
-   "gate-5"
+   "gate-5",
+   "gnd-1250",
+   "gnd-0105"
   ],
   "1": [
    "1st-floor"
   ],
   "2": [
-   "store"
+   "store",
+   "store-0152"
   ],
   "3": [
-   "library-3f"
+   "lib-1232",
+   "conf-1233"
   ],
+  "3_src": "Mir 16 Dec: the library (12:32:50) and the conference room (12:33:55) replace the 12:33:10 conference still (library-3f)",
+  "photos": [
+   "firetruck",
+   "army",
+   "mamun"
+  ],
+  "photos_src": "video frames, not CCTV: no floor and no leader (Mir 12 Dec firetruck; Mir 16 Dec the soldiers at 12:51, Mamun's rescue)",
   "4": [
    "kitchen-4f",
    "masked-4f"
@@ -63,14 +74,14 @@
   "back_src": "Mir 15 Dec: WEST SIDE camera, 03:30:30, the staff taken to the back of the building"
  },
  "people": {
-  "count": 28,
-  "count_src": "P70 (28 journalists and employees trapped inside), P4 (on the roof and elsewhere in the building)",
+  "count": 29,
+  "count_src": "P70 (29 journalists and employees trapped inside; Mir 16 Dec: 29 everywhere, was 28), P4 (on the roof and elsewhere in the building); js/building.js > buildDots draws this many",
   "roof_from": 25,
   "roof_from_src": "T3, F6 (reached the rooftop, took shelter and locked the door)",
   "down_at": 209,
   "down_src": "T25, F22 (3:29: brought down by the army and gathered at the back of the building)",
   "away_after": 240,
-  "away_src": "P5 (evacuated after around 4:00am) + F23 (by 4:20 am all brought out of the compound): the 28 leave from 4 am",
+  "away_src": "P5 (evacuated after around 4:00am) + F23 (by 4:20 am all brought out of the compound): the 29 leave from 4 am",
   "away_by": 260,
   "away_by_src": "F23 (by 4:20 am all the staff had been brought out of the compound)"
  },
@@ -242,7 +253,8 @@
   {
    "at": 140,
    "what": "Mamun assaulted during the evacuation; officials abandon the crane plan",
-   "src": "F19 (around 2:20 am)"
+   "src": "F19 (around 2:20 am)",
+   "note": "not drawn and no longer on the page: its card was removed (Mir 16 Dec)"
   },
   {
    "at": 160,
@@ -297,7 +309,7 @@
   "to_src": "not given: drawn out with the main fire (T18), like the road fires"
  },
  "scenes": {
-  "about": "Scroll keyframes for site/js/building.js. One entry per step card, in page order; 'beats' are reached as the card arrives (first) and while it is read (the rest). t = minutes after midnight, chosen inside the minute the card's source gives; level = the floor that lifts out; still = the CCTV card (ids in site/parts/building.html); cam = framing. Never shown as numbers.",
+  "about": "Scroll keyframes for site/js/building.js. One entry per step card, in page order; 'beats' are reached as the card arrives (first) and while it is read (the rest). The clock rolls between beats, so a beat before a new still sits where the clock's minute turns as that still comes in (Mir 16 Dec: 12:32 then 12:33; 12:50 then 12:51; 1:52). t = minutes after midnight, chosen inside the minute the card's source gives; level = the floor that lifts out; still = the CCTV card (ids in site/parts/building.html); cam = framing. Never shown as numbers.",
   "building": {
    "start": {
     "t": 22.4,
@@ -306,11 +318,13 @@
    },
    "cards": [
     {
-     "src": "T1, F4 (12:22)",
+     "src": "T1, F4 (12:22); still gate-1 12:22:25 (Mir 16 Dec)",
      "beats": [
       {
        "t": 22.45,
-       "cam": "whole"
+       "level": "G",
+       "still": "gate-1",
+       "cam": "still"
       }
      ]
     },
@@ -358,36 +372,36 @@
      ]
     },
     {
-     "src": "T10 (12:31), P61 (12:32am), T14, F8 (12:32); still library-3f 12:33:10",
+     "src": "T10 (12:31), P61 (12:32am), T14, F8 (12:32); stills lib-1232 12:32:50 and conf-1233 12:33:55 (Mir 16 Dec: the library at 12:32, then the conference room at 12:33)",
      "beats": [
       {
-       "t": 31.75,
+       "t": 32.05,
        "level": "3",
-       "still": "library-3f",
+       "still": "lib-1232",
        "cam": "still"
       },
       {
-       "t": 32.25,
+       "t": 33.92,
        "level": "3",
-       "still": "library-3f",
+       "still": "conf-1233",
        "cam": "still"
       }
      ]
     },
     {
-     "src": "P68, F7 (around 12:32)",
+     "src": "P68, F7 (around 12:32): drawn at 12:33, after the 12:33 conference-room still (Mir 16 Dec), so the clock never runs back",
      "beats": [
       {
-       "t": 32.45,
+       "t": 33.96,
        "cam": "street"
       }
      ]
     },
     {
-     "src": "T17 (12:32), T9 (12:34), T13 (12:38); stills 12:33:19, 00:36:42, 00:40:47",
+     "src": "T17 (12:32), T9 (12:34), T13 (12:38); stills 12:33:19, 00:36:42, 00:40:47 (the first beat at its still's minute, 12:33, since Mir 16 Dec)",
      "beats": [
       {
-       "t": 32.55,
+       "t": 33.98,
        "level": "4",
        "still": "masked-4f",
        "cam": "still"
@@ -457,14 +471,22 @@
      ]
     },
     {
-     "src": "T21, F11 (12:50-12:53), Mir 12 Dec",
+     "src": "T21, F11 (12:50-12:53), Mir 12 Dec; stills gnd-1250 00:50:57 (the ground floor ablaze), then the soldiers' frame from 12:51 (Mir 16 Dec)",
      "beats": [
       {
-       "t": 50.45,
+       "t": 50.6,
+       "level": "G",
+       "still": "gnd-1250",
+       "cam": "still"
+      },
+      {
+       "t": 51.3,
+       "still": "army",
        "cam": "street"
       },
       {
        "t": 53.3,
+       "still": "army",
        "cam": "street"
       }
      ]
@@ -480,58 +502,52 @@
      ]
     },
     {
-     "src": "T18, F13 (1:05), F15, P51 (the storeroom fire burns on)",
+     "src": "T18, F13 (1:05), F15, P51 (the storeroom fire burns on); still gnd-0105 01:05:13, the ground-floor lift lobby (Mir 16 Dec): the ground floor lifts out",
      "beats": [
       {
-       "t": 65.4,
-       "level": "2",
-       "cam": "whole"
+       "t": 65.22,
+       "level": "G",
+       "still": "gnd-0105",
+       "cam": "still"
       }
      ]
     },
     {
-     "src": "T5, F14 (1:13), T6, F16 (1:34-1:47), T24, F18 (1:47 storeroom still raging): the 2nd floor lifts out",
+     "src": "T6, F16 (1:34: the roof's smoke thickens again), T24, F18 (the storeroom still burning); still store-0152 01:52:16, 2nd floor store (Mir 16 Dec: the card starts at 1:34 and ends on the 1:52 still; the 1:13 clearing, T5 and F14, is drawn but no longer in the card)",
      "beats": [
       {
-       "t": 73.3,
+       "t": 94.3,
        "level": "R",
        "cam": "roof"
       },
       {
-       "t": 94.3,
-       "level": "2",
-       "cam": "whole"
+       "t": 111.6,
+       "level": "R",
+       "cam": "roof"
       },
       {
-       "t": 107.3,
+       "t": 112.27,
        "level": "2",
-       "cam": "whole"
+       "still": "store-0152",
+       "cam": "still"
       }
      ]
     },
     {
-     "src": "F17 (1:45-1:50 am)",
+     "src": "F17 (1:45-1:50 am; Mir 16 Dec: 'Around 1:50'): held at 1:52, after the 1:52 still, so the clock never runs back",
      "beats": [
       {
-       "t": 110.2,
+       "t": 112.3,
        "cam": "roof"
       }
      ]
     },
     {
-     "src": "P74 (around 2:00am), P5 (additional police around 2:00am)",
+     "src": "P74 (around 2:00am), P5 (additional police around 2:00am); the frame of Mamun's rescue (Mir 16 Dec). The 2:20 card (F19) was removed (Mir 16 Dec)",
      "beats": [
       {
        "t": 120.2,
-       "cam": "whole"
-      }
-     ]
-    },
-    {
-     "src": "F19 (around 2:20 am)",
-     "beats": [
-      {
-       "t": 140.2,
+       "still": "mamun",
        "cam": "whole"
       }
      ]
