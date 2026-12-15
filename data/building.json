@@ -619,5 +619,15 @@
  },
  "density": {
   "src": "plan/storyboard.md v3 > 2 > I.3: 0.5 inside, 1.0 at 12:46-1:13, 0.6 at 1:34-1:47, 0.4 from 2 am, 0.3 by 4:20 (js/building.js > density)"
+ },
+ "crane": {
+  "up": 110,
+  "down": 140,
+  "src": "F17 (1:45-1:50 am: two or three firefighters reach the roof and try to evacuate the staff with a crane), P74 (around 2:00 am: the crane rescue of Mamun), F19 (around 2:20 am: officials abandon the crane plan; that card was removed, the time still ends the crane). Drawn from the fire engine's turntable to the roof's front edge (schematic): Mir 16 Dec, the army and the fire service made realistic"
+ },
+ "roof_help": {
+  "fire_service": 110,
+  "army": 160,
+  "src": "F17 (firefighters on the roof, 1:45-1:50 am), F20 (three or four soldiers reach the roof, around 2:40 am); both go down with the 29 at 3:29 (T25, F22): when they left is not given"
  }
 }
