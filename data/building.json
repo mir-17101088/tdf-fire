@@ -513,17 +513,13 @@
      ]
     },
     {
-     "src": "T6, F16 (1:34: the roof's smoke thickens again), T24, F18 (the storeroom still burning); still store-0152 01:52:16, 2nd floor store (Mir 16 Dec: the card starts at 1:34 and ends on the 1:52 still; the 1:13 clearing, T5 and F14, is drawn but no longer in the card)",
+     "src": "T6, F16 (1:34: the roof's smoke thickens again), T24, F18 (the storeroom still burning); still store-0152 01:52:16, 2nd floor store (Mir 16 Dec: the still shows from the card's arrival while the clock runs 1:34 to 1:52; the 1:13 clearing, T5 and F14, is drawn but no longer in the card)",
      "beats": [
       {
        "t": 94.3,
-       "level": "R",
-       "cam": "roof"
-      },
-      {
-       "t": 111.6,
-       "level": "R",
-       "cam": "roof"
+       "level": "2",
+       "still": "store-0152",
+       "cam": "still"
       },
       {
        "t": 112.27,
