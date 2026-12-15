@@ -3,7 +3,7 @@
 
 Goes live at **https://campaign.thedailystar.net/the-daily-star-fire/** on 19 December 2026.
 
-This folder is the finished website: plain static files, no server code; fonts and scripts are self-hosted. The one outside call is the route map's background tiles (OpenStreetMap for now). Every path inside it is relative, so it works at the root of a domain (a Vercel preview) and inside a `/the-daily-star-fire/` folder on the live server.
+This folder is the finished website: plain static files, no server code; fonts, scripts and the route map's background tiles (img/tiles/, drawn from OpenStreetMap data, © OpenStreetMap contributors) are all self-hosted: the page calls no outside service. Every path inside it is relative, so it works at the root of a domain (a Vercel preview) and inside a `/the-daily-star-fire/` folder on the live server.
 
 Don't edit these files by hand. They are written by `build.py` from the project folder (`dist/`).
 
@@ -97,6 +97,7 @@ A Vercel preview (`*.vercel.app`) sends `X-Robots-Tag: noindex`, so it never com
 | `js/` | Minified, hashed. Scroll steps, charts and the story's own scenes (the CSS is inside `index.html`) |
 | `vendor/` | GSAP + ScrollTrigger in one file (loaded after the page has painted; skipped under reduced motion) |
 | `fonts/` | Newsreader and IBM Plex (WOFF2, cut to the characters the page uses; OFL licences included) |
-| `img/` | Photos (AVIF, WebP, JPEG at several sizes), share images, favicon |
+| `img/` | Photos (AVIF, WebP, JPEG at several sizes), share images, favicon; `img/tiles/` the route map's background (drawn from OpenStreetMap data, © OpenStreetMap contributors) |
+| `media/` | The two muted CCTV clips in the building section (H.264, no audio) |
 | `robots.txt`, `sitemap.xml` | For search engines (see section 2) |
 | `vercel.json` | Vercel preview settings only (caching, noindex on `*.vercel.app`) |
