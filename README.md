@@ -1,6 +1,6 @@
 # {{Headline}}
 
-
+The Daily Star, by {{Reporter}}. Design & development: Mir Rownak.
 
 Goes live at **{{https://campaign.thedailystar.net/slug/}}** on {{date}}.
 

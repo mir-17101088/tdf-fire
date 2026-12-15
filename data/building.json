@@ -125,21 +125,23 @@
  "fire": [
   {
    "level": "G",
-   "from": 28,
+   "from": 40,
    "to": 65,
-   "src": "T15 (set inside the main gate premises), T18, F13 (out 1:05)"
+   "src": "Mir 15 Dec (the fire inside the ground, 1st and 2nd floors was from 12:40; the 12:32 fire was outside, on the road), T4 (raging on G and 1st by 12:46), T18, F13 (out 1:05)",
+   "rage": 46
   },
   {
    "level": "1",
-   "from": 46,
+   "from": 40,
    "to": 65,
-   "src": "T4 (raging on G and 1st by 12:46), T18, F13"
+   "src": "Mir 15 Dec (inside fire from 12:40), T4 (raging on G and 1st by 12:46), T18, F13",
+   "rage": 46
   },
   {
    "level": "2",
    "from": 40,
    "to": 150,
-   "src": "T16 (12:40), T24 and F18 (still raging 1:47), P62 (until at least 2:30am)",
+   "src": "T16 (12:40), Mir 15 Dec (inside fire from 12:40), T24 and F18 (still raging 1:47), P62 (until at least 2:30am)",
    "note": "storeroom; the end is 'at least'"
   },
   {
@@ -287,6 +289,12 @@
   "src": "P68, F7 (a small crowd setting fire to objects on the road, ~12:32)",
   "to": 65,
   "to_src": "not given: drawn out with the main fire (T18). The Jamuna video shows road fires still smouldering at about 1:01-1:02 (research/footage.md A)"
+ },
+ "gate_fire": {
+  "from": 28,
+  "src": "T15 (12:28: fire set inside the premises of the main gate, i.e. in the forecourt, outside the building; Mir 15 Dec: no fire inside the building before 12:40)",
+  "to": 65,
+  "to_src": "not given: drawn out with the main fire (T18), like the road fires"
  },
  "scenes": {
   "about": "Scroll keyframes for site/js/building.js. One entry per step card, in page order; 'beats' are reached as the card arrives (first) and while it is read (the rest). t = minutes after midnight, chosen inside the minute the card's source gives; level = the floor that lifts out; still = the CCTV card (ids in site/parts/building.html); cam = framing. Never shown as numbers.",
