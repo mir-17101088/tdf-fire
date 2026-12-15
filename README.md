@@ -1,10 +1,9 @@
-# {{Headline}}
+# ‘We’re on our way’
 
-The Daily Star, by {{Reporter}}. Design & development: Mir Rownak.
 
-Goes live at **{{https://campaign.thedailystar.net/slug/}}** on {{date}}.
+Goes live at **https://campaign.thedailystar.net/the-daily-star-fire/** on 19 December 2026.
 
-This folder is the finished website: plain static files, no server code, no calls to outside services (fonts and scripts are self-hosted). Every path inside it is relative, so it works at the root of a domain (a Vercel preview) and inside a `/{{slug}}/` folder on the live server.
+This folder is the finished website: plain static files, no server code; fonts and scripts are self-hosted. The one outside call is the route map's background tiles (OpenStreetMap for now). Every path inside it is relative, so it works at the root of a domain (a Vercel preview) and inside a `/the-daily-star-fire/` folder on the live server.
 
 Don't edit these files by hand. They are written by `build.py` from the project folder (`dist/`).
 
@@ -12,10 +11,10 @@ Don't edit these files by hand. They are written by `build.py` from the project 
 
 ## 1. Put it live
 
-1. Copy **everything in this folder** (except `.git`) into a folder named `{{slug}}` at the web root of `campaign.thedailystar.net`, so that `index.html` is served at {{https://campaign.thedailystar.net/slug/}}.
+1. Copy **everything in this folder** (except `.git`) into a folder named `the-daily-star-fire` at the web root of `campaign.thedailystar.net`, so that `index.html` is served at https://campaign.thedailystar.net/the-daily-star-fire/.
    - `vercel.json` and this file aren't needed on the live server. They're harmless if copied.
-2. **Keep the trailing slash.** `.../{{slug}}` (no slash) must redirect to `.../{{slug}}/`. nginx and Apache do this for real folders by default.
-3. If the site sits behind Cloudflare, purge the cache for `/{{slug}}/` after each upload.
+2. **Keep the trailing slash.** `.../the-daily-star-fire` (no slash) must redirect to `.../the-daily-star-fire/`. nginx and Apache do this for real folders by default.
+3. If the site sits behind Cloudflare, purge the cache for `/the-daily-star-fire/` after each upload.
 
 Make sure these types are served (older servers may not know them): `.avif` as `image/avif`, `.webp` as `image/webp`, `.woff2` as `font/woff2`. Serve HTML, JS, CSS, SVG and XML with gzip or Brotli: the page is measured with compression on.
 
@@ -32,19 +31,19 @@ The build gives the JavaScript bundle and the vendor files a content hash in the
 **nginx:**
 
 ```nginx
-location /{{slug}}/ {
+location /the-daily-star-fire/ {
     index index.html;
     add_header Cache-Control "public, max-age=0, must-revalidate";
 }
-location ~ ^/{{slug}}/(fonts|img|media)/ {
+location ~ ^/the-daily-star-fire/(fonts|img|media)/ {
     add_header Cache-Control "public, max-age=604800";
 }
-location ~ ^/{{slug}}/(js|vendor)/.*[.-][0-9a-f]{8,}\.[a-z0-9]+$ {
+location ~ ^/the-daily-star-fire/(js|vendor)/.*[.-][0-9a-f]{8,}\.[a-z0-9]+$ {
     add_header Cache-Control "public, max-age=31536000, immutable";
 }
 ```
 
-**Apache** (a `.htaccess` inside `{{slug}}/`, if `AllowOverride` permits it):
+**Apache** (a `.htaccess` inside `the-daily-star-fire/`, if `AllowOverride` permits it):
 
 ```apache
 DirectoryIndex index.html
@@ -78,7 +77,7 @@ Already in the page:
 **One step on the live server:** crawlers read `robots.txt` only at the root of a domain. If `https://campaign.thedailystar.net/robots.txt` exists, add the line below (don't replace the file); if it doesn't, create it from this folder's `robots.txt`:
 
 ```
-Sitemap: {{https://campaign.thedailystar.net/slug/}}sitemap.xml
+Sitemap: https://campaign.thedailystar.net/the-daily-star-fire/sitemap.xml
 ```
 
 **After it's live:**
