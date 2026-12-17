@@ -41,6 +41,28 @@
   },
   {
    "type": "Feature",
+   "id": "route-army-farmgate",
+   "properties": {
+    "id": "route-army-farmgate",
+    "name": "The first army soldiers, from the Farmgate side, 12:32 (Mir 17 Dec; not in the KML): drawn along the fire service's Farmgate road, ~10 m to its west, ending ~35 m short of The Daily Star",
+    "length_m": 90
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      90.390316,
+      23.756961
+     ],
+     [
+      90.390615,
+      23.756197
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
    "id": "route-army-karwan-bazar",
    "properties": {
     "id": "route-army-karwan-bazar",
