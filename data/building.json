@@ -75,13 +75,13 @@
  },
  "people": {
   "count": 29,
-  "count_src": "P70 (29 journalists and employees trapped inside; Mir 16 Dec: 29 everywhere, was 28), P4 (on the roof and elsewhere in the building); js/building.js > buildDots draws this many",
+  "count_src": "P77 (29 journalists and employees trapped inside; Mir 16 Dec: 29 everywhere, was 28), P16 (on the roof and elsewhere in the building); js/building.js > buildDots draws this many",
   "roof_from": 25,
   "roof_from_src": "T3, F6 (reached the rooftop, took shelter and locked the door)",
   "down_at": 209,
   "down_src": "T25, F22 (3:29: brought down by the army and gathered at the back of the building)",
   "away_after": 240,
-  "away_src": "P5 (evacuated after around 4:00am) + F23 (by 4:20 am all brought out of the compound): the 29 leave from 4 am",
+  "away_src": "P9 (evacuated after around 4:00am) + F23 (by 4:20 am all brought out of the compound): the 29 leave from 4 am",
   "away_by": 260,
   "away_by_src": "F23 (by 4:20 am all the staff had been brought out of the compound)"
  },
@@ -123,7 +123,7 @@
   {
    "level": "2",
    "at": 40,
-   "src": "T16, P61",
+   "src": "T16, P67",
    "note": "tried to force the storeroom; burning paper pushed through the door"
   },
   {
@@ -152,7 +152,7 @@
    "level": "2",
    "from": 40,
    "to": 150,
-   "src": "T16 (12:40), Mir 15 Dec (inside fire from 12:40), T24 and F18 (still raging 1:47), P62 (until at least 2:30am)",
+   "src": "T16 (12:40), Mir 15 Dec (inside fire from 12:40), T24 and F18 (still raging 1:47), P68 (until at least 2:30am)",
    "note": "storeroom; the end is 'at least'"
   },
   {
@@ -218,7 +218,7 @@
   {
    "at": 32,
    "what": "army near the premises, not stopping the crowd",
-   "src": "P68, F7, Mir 12 Dec"
+   "src": "P75, F7, Mir 12 Dec"
   },
   {
    "at": 50,
@@ -228,17 +228,17 @@
   {
    "at": 61,
    "what": "fire service arrives from the Farmgate side; stopped by the mob on its way (photo)",
-   "src": "T22, F12, P50, Mir 12 Dec"
+   "src": "T22, F12, P65, Mir 12 Dec"
   },
   {
    "at": 65,
    "what": "main fire on G and 1st out",
-   "src": "T18, F13, P51"
+   "src": "T18, F13, P66"
   },
   {
    "at": 120,
    "what": "additional police arrive",
-   "src": "P5 (\"Additional police did not arrive until around 2:00am\")"
+   "src": "P9 (\"Additional police did not arrive until around 2:00am\")"
   },
   {
    "at": 110,
@@ -248,7 +248,7 @@
   {
    "at": 120,
    "what": "crane rescue of the cafeteria manager Mamun; members of the mob try to pull him away",
-   "src": "P74 (around 2:00am)"
+   "src": "P80 (around 2:00am)"
   },
   {
    "at": 140,
@@ -287,18 +287,18 @@
    "at": 20,
    "who": "Ilias Hossain",
    "text": "Prothom Alo done, now come to Daily Star everyone.",
-   "src": "P54"
+   "src": "P60"
   },
   {
    "at": 50,
    "who": "Zyma Islam",
    "text": "I can’t breathe anymore. There’s too much smoke. I’m inside. You are killing me.",
-   "src": "P63, T23"
+   "src": "P69, T23"
   }
  ],
  "road_fire": {
   "from": 32,
-  "src": "P68, F7 (a small crowd setting fire to objects on the road, ~12:32)",
+  "src": "P75, F7 (a small crowd setting fire to objects on the road, ~12:32)",
   "to": 65,
   "to_src": "not given: drawn out with the main fire (T18). The Jamuna video shows road fires still smouldering at about 1:01-1:02 (research/footage.md A)"
  },
@@ -372,7 +372,7 @@
      ]
     },
     {
-     "src": "T10 (12:31), P61 (12:32am), T14, F8 (12:32); stills lib-1232 12:32:50 and conf-1233 12:33:55 (Mir 16 Dec: the library at 12:32, then the conference room at 12:33)",
+     "src": "T10 (12:31), P67 (12:32am), T14, F8 (12:32); stills lib-1232 12:32:50 and conf-1233 12:33:55 (Mir 16 Dec: the library at 12:32, then the conference room at 12:33)",
      "beats": [
       {
        "t": 32.05,
@@ -389,10 +389,11 @@
      ]
     },
     {
-     "src": "P68, F7 (around 12:32): drawn at 12:33, after the 12:33 conference-room still (Mir 16 Dec), so the clock never runs back",
+     "src": "P75, F7 (around 12:32): drawn at 12:33, after the 12:33 conference-room still (Mir 16 Dec), so the clock never runs back; the clip army-1233, \"12.33am army near daily star.mp4\" (Mir 17 Dec)",
      "beats": [
       {
        "t": 33.96,
+       "still": "army-1233",
        "cam": "street"
       }
      ]
@@ -421,7 +422,7 @@
      ]
     },
     {
-     "src": "T16 (12:40), P61; still store 12:40:48",
+     "src": "T16 (12:40), P67; still store 12:40:48",
      "beats": [
       {
        "t": 40.85,
@@ -438,7 +439,7 @@
      ]
     },
     {
-     "src": "P4; still roof-1243 12:43:22",
+     "src": "P16; still roof-1243 12:43:22",
      "beats": [
       {
        "t": 43.4,
@@ -460,7 +461,7 @@
      ]
     },
     {
-     "src": "T23, F10, P63 (12:50); still roof-1250 12:50:37",
+     "src": "T23, F10, P69 (12:50); still roof-1250 12:50:37",
      "beats": [
       {
        "t": 50.2,
@@ -492,7 +493,7 @@
      ]
     },
     {
-     "src": "T22, F12, P50 (around 1:00-1:02), KML; fire-truck photo (Mir 12 Dec)",
+     "src": "T22, F12, P65 (around 1:00-1:02), KML; fire-truck photo (Mir 12 Dec)",
      "beats": [
       {
        "t": 61.2,
@@ -502,7 +503,7 @@
      ]
     },
     {
-     "src": "T18, F13 (1:05), F15, P51 (the storeroom fire burns on); still gnd-0105 01:05:13, the ground-floor lift lobby (Mir 16 Dec): the ground floor lifts out",
+     "src": "T18, F13 (1:05), F15, P66 (the storeroom fire burns on); still gnd-0105 01:05:13, the ground-floor lift lobby (Mir 16 Dec): the ground floor lifts out",
      "beats": [
       {
        "t": 65.22,
@@ -539,7 +540,7 @@
      ]
     },
     {
-     "src": "P74 (around 2:00am), P5 (additional police around 2:00am); the frame of Mamun's rescue (Mir 16 Dec). The 2:20 card (F19) was removed (Mir 16 Dec)",
+     "src": "P80 (around 2:00am), P9 (additional police around 2:00am); the frame of Mamun's rescue (Mir 16 Dec). The 2:20 card (F19) was removed (Mir 16 Dec)",
      "beats": [
       {
        "t": 120.2,
@@ -549,7 +550,7 @@
      ]
     },
     {
-     "src": "F20 (around 2:40 am), P59 (2:41am), F21 (4th-floor cafe smoke until at least 3 am)",
+     "src": "F20 (around 2:40 am), P5 (2:41am), F21 (4th-floor cafe smoke until at least 3 am)",
      "beats": [
       {
        "t": 160.2,
@@ -578,7 +579,7 @@
      ]
     },
     {
-     "src": "F23 (by 4:20 am), P5 (after around 4:00am)",
+     "src": "F23 (by 4:20 am), P9 (after around 4:00am)",
      "beats": [
       {
        "t": 240.3,
@@ -615,7 +616,7 @@
  },
  "fire_service_travel": {
   "from": 59.8,
-  "src": "T22, F12, P50 (around 1:00-1:02): the ghost mark enters at the Farmgate end of the drawn avenue and reaches the front at 1:01"
+  "src": "T22, F12, P65 (around 1:00-1:02): the ghost mark enters at the Farmgate end of the drawn avenue and reaches the front at 1:01"
  },
  "density": {
   "src": "plan/storyboard.md v3 > 2 > I.3: 0.5 inside, 1.0 at 12:46-1:13, 0.6 at 1:34-1:47, 0.4 from 2 am, 0.3 by 4:20 (js/building.js > density)"
@@ -623,7 +624,7 @@
  "crane": {
   "up": 118,
   "down": 140,
-  "src": "Mir 16 Dec, round 5: the crane shows only at 2:00 am (it rises 1:56-2:00, js/building.js > Night: up +/- 2, so it is at the roof as the 2 am card arrives; nothing at the 1:52 card). P74 (around 2:00 am: the crane rescue of Mamun), F19 (around 2:20 am: officials abandon the crane plan; that card was removed, the time still ends the crane). F17 (1:45-1:50 am: firefighters try to evacuate the staff with a crane) no longer raises it. Drawn from the fire engine's turntable to the roof's front edge (schematic): Mir 16 Dec, the army and the fire service made realistic"
+  "src": "Mir 16 Dec, round 5: the crane shows only at 2:00 am (it rises 1:56-2:00, js/building.js > Night: up +/- 2, so it is at the roof as the 2 am card arrives; nothing at the 1:52 card). P80 (around 2:00 am: the crane rescue of Mamun), F19 (around 2:20 am: officials abandon the crane plan; that card was removed, the time still ends the crane). F17 (1:45-1:50 am: firefighters try to evacuate the staff with a crane) no longer raises it. Drawn from the fire engine's turntable to the roof's front edge (schematic): Mir 16 Dec, the army and the fire service made realistic"
  },
  "roof_help": {
   "fire_service": 110,
