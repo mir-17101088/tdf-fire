@@ -23,18 +23,23 @@
    "properties": {
     "id": "route-fire-service-farmgate",
     "name_kml": "First Fire Service vehicle arrived from farmgate as the karwan bazar road was blocked)",
-    "length_m": 125
+    "length_m": 113,
+    "note": "The KML line moved onto the west carriageway of Kazi Nazrul Islam Avenue (OSM way 528310083), where Mir marked it on the map, 17 Dec"
    },
    "geometry": {
     "type": "LineString",
     "coordinates": [
      [
-      90.390408,
-      23.756991
+      90.3904908,
+      23.75702
      ],
      [
-      90.390824,
-      23.755932
+      90.3905094,
+      23.7569816
+     ],
+     [
+      90.3908605,
+      23.756061
      ]
     ]
    }
@@ -44,19 +49,19 @@
    "id": "route-army-farmgate",
    "properties": {
     "id": "route-army-farmgate",
-    "name": "The first army soldiers, from the Farmgate side, 12:32 (Mir 17 Dec; not in the KML): drawn along the fire service's Farmgate road, ~10 m to its west, ending ~35 m short of The Daily Star",
+    "name": "The first army soldiers, from the Farmgate side, 12:32 (Mir 17 Dec; not in the KML): down the southbound (east) carriageway of Kazi Nazrul Islam Avenue (OSM way 528310084), where Mir marked it on the map, stopping north of The Daily Star",
     "length_m": 90
    },
    "geometry": {
     "type": "LineString",
     "coordinates": [
      [
-      90.390316,
-      23.756961
+      90.3906281,
+      23.757041
      ],
      [
-      90.390615,
-      23.756197
+      90.3909244,
+      23.75628
      ]
     ]
    }
