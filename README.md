@@ -1,4 +1,4 @@
-# No clear command as two newspapers burned (on the page: ‘We’re on our way’)
+# Interim govt looked on as two dailies burned (on the page: ‘We’re on our way’)
 
 
 Goes live at **https://campaign.thedailystar.net/the-daily-star-fire/** on 19 December 2026.
