@@ -66,24 +66,30 @@ AddType font/woff2 .woff2
 
 ---
 
-## 2. Search engines and share cards
+## 2. Search engines, AI crawlers and share cards
 
-Already in the page:
-- Title, description, author, robots directives (large image previews allowed) and the canonical URL.
-- Open Graph and X (Twitter) cards with `img/share.jpg`, a 1200 x 630 crop of the hero photo.
-- `NewsArticle` structured data: headline, description, author, contributor (Mir Rownak), publisher (The Daily Star), publish date, and the hero photo in 16:9, 4:3 and 1:1 crops (`img/share-16x9.jpg`, `share-4x3.jpg`, `share-1x1.jpg`).
-- `sitemap.xml` and `robots.txt`.
+Already in the page (nothing to add on the server):
+- Every paragraph is in the HTML itself, readable with JavaScript off, so search engines and AI crawlers that don't run scripts read the whole story.
+- Title, description, authors, keywords (`keywords`, `news_keywords`), robots directives (index, follow, full snippets, large image and video previews) and the canonical URL.
+- Open Graph and X (Twitter) cards with `img/share.jpg` (1200 x 630).
+- `NewsArticle` structured data: headline, description, keywords, authors, contributor (Mir Rownak), publisher (The Daily Star), language, publish date, free to read, and the share photo in 16:9, 4:3 and 1:1 crops (`img/share-16x9.jpg`, `share-4x3.jpg`, `share-1x1.jpg`).
+- `sitemap.xml` (with Google News and image entries) and `robots.txt` (every crawler allowed, AI search and AI crawlers named).
 
-**One step on the live server:** crawlers read `robots.txt` only at the root of a domain. If `https://campaign.thedailystar.net/robots.txt` exists, add the line below (don't replace the file); if it doesn't, create it from this folder's `robots.txt`:
-
-```
-Sitemap: https://campaign.thedailystar.net/the-daily-star-fire/sitemap.xml
-```
+**On the live server (needed: crawlers read `robots.txt` only at the root of a domain, never inside a folder):**
+1. If `https://campaign.thedailystar.net/robots.txt` exists, add this line to it (don't replace the file); if it doesn't exist, create it from this folder's `robots.txt`:
+   ```
+   Sitemap: https://campaign.thedailystar.net/the-daily-star-fire/sitemap.xml
+   ```
+2. Make sure that root file doesn't `Disallow` `/the-daily-star-fire/`, and doesn't shut out the AI crawlers this folder's `robots.txt` names, if they should read the story: OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User, DuckAssistBot, MistralAI-User (AI search and answers); GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot, Amazonbot, Meta-ExternalAgent (AI model crawlers, which The Daily Star's policy may decide against).
+3. Behind Cloudflare: check Security > Bots and AI Crawl Control. Cloudflare can block AI crawlers and add AI-blocking lines to `robots.txt` on its own; allow the crawlers above there too, and don't let Bot Fight Mode challenge search engines.
+4. The page must answer 200 to crawlers (not a login, challenge or "coming soon" page), and `.../the-daily-star-fire` must redirect to `.../the-daily-star-fire/`.
 
 **After it's live:**
-1. Google Search Console: submit the sitemap and request indexing of the page.
-2. Check the article data at https://search.google.com/test/rich-results.
-3. Refresh the share card at https://developers.facebook.com/tools/debug/ ("Scrape Again"). Share cards only show the photo once the page is live at its address.
+1. Google Search Console: submit the sitemap, then URL Inspection > Request indexing for the page.
+2. Bing Webmaster Tools: submit the sitemap (or import the site from Search Console). Bing's index also feeds Copilot and DuckDuckGo.
+3. Check the article data at https://search.google.com/test/rich-results.
+4. Refresh the share card at https://developers.facebook.com/tools/debug/ ("Scrape Again"). Share cards only show the photo once the page is live at its address.
+5. Link to the page from thedailystar.net (the home page or a related story): crawlers find new pages fastest through links.
 
 A Vercel preview (`*.vercel.app`) sends `X-Robots-Tag: noindex`, so it never competes with the live page in search. The header is added only for hosts ending in `.vercel.app`; a custom domain on Vercel is indexable.
 
@@ -99,5 +105,5 @@ A Vercel preview (`*.vercel.app`) sends `X-Robots-Tag: noindex`, so it never com
 | `fonts/` | Newsreader and IBM Plex (WOFF2, cut to the characters the page uses; OFL licences included) |
 | `img/` | Photos (AVIF, WebP, JPEG at several sizes), share images, favicon; `img/tiles/` the route map's background (drawn from OpenStreetMap data, © OpenStreetMap contributors) |
 | `media/` | The two muted CCTV clips in the building section (H.264, no audio) |
-| `robots.txt`, `sitemap.xml` | For search engines (see section 2) |
+| `robots.txt`, `sitemap.xml` | For search engines and AI crawlers (see section 2) |
 | `vercel.json` | Vercel preview settings only (caching, noindex on `*.vercel.app`) |
